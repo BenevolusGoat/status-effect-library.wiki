@@ -15,6 +15,8 @@ Adding callbacks within your mod is quite simple! It works similarly to how you 
 Below is an example from Epiphany with their "Psychic Collapse" effect
 
 ```Lua
+local SEL = StatusEffectLibrary
+
 ---@param ent Entity
 ---@param customData table
 function COLLAPSE:PreAddEffect(ent, _, customData)
