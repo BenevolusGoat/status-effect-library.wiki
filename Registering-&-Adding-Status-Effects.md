@@ -4,7 +4,7 @@ All the basic information you need on creating a simple status effect
 ## Registering a status effect
 In order to apply a custom status effect, you need to register it first.
 
-### StatusEffectLibrary.RegisterStatusEffect(`string` identifier, `Sprite?` icon, `Color?` color, `EntityFlag?` ignoreFlags, `boolean?` customTargetCheck, `boolean?` dynamicIconPosition): `StatusConfig`
+### StatusEffectLibrary.RegisterStatusEffect(`string` identifier, `Sprite?` icon, `Color?` color, `EntityFlag?` ignoreFlags, `boolean?` customTargetCheck, `boolean?` staticIconPosition): `StatusConfig`
 Register your status effect with a variety of options, which then returns the configuration data created for it if needed. All values with a question mark means they're optional
 
 - `identifier`: The unique string name for your status effect. This is converted into an enum under `StatusFlag`. So, if you used "MY_EFFECT" as your identifier, your enum would be `StatusEffectLibrary.StatusFlag.MY_EFFECT`.
@@ -12,7 +12,7 @@ Register your status effect with a variety of options, which then returns the co
 - `color`: Optional. If your status effect changes the color of an enemy, provide a Color object. It will be applied constantly until the effect ends.
 - `ignoreFlags`: Optional. When bosses receive most of any status effects, they cannot receive another one until a custom countdown timer has expired. Sometimes your status effects may involve the use of vanilla effects. Define the respective EntityFlag(s) so that one doesn't block out the other.
 - `customTargetCheck`: Optional. When applying a status effect, the library has a custom check it goes through to determine if that entity should have a status effect applied or not. Set this to `true` if you wish to override this check, allowing you to do a custom check yourself.
-- `dynamicIconPosition`: Optional, `true` by default. Some icons are more literal floating icons above the entity's head. Some are meant to be attached to the head, like posion, burn, and charm. Set this to `false` if you wish this icon to not change positions when other icons are present.
+- `staticIconPosition`: Optional. Some icons are more literal floating icons above the entity's head. Some are meant to be attached to the head, like posion, burn, and charm. Set this to `true` if you wish this icon to not change positions when other icons are present.
 
 An example from the main.lua:
 ```Lua
