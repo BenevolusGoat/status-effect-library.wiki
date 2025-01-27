@@ -49,11 +49,13 @@ Holds information about a single status effect
 - Countdown: `integer`
 - Source: `EntityRef`
 - Icon: `Sprite?`
+- DynamicIconPostiion: `boolean?`
 - Color: `Color?`
 - CustomData: `table`
 
 ### StatusConfig
 - Icon: `Sprite?`
+- DynamicIconPostiion: `boolean?`
 - Color: `Color?`
 - IgnoreFlags: `EntityFlag?`
 - CustomTargetCheck: `boolean?`
