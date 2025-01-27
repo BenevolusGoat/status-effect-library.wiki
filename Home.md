@@ -11,4 +11,8 @@ Setting up the library is simple. If you look at the main code of this repositor
 ***
 ## Tutorials
 
-n/a for now
+* [Home](https://github.com/BenevolusGoat/status-effect-library/wiki)
+* [Classes & Enums](https://github.com/BenevolusGoat/status-effect-library/wiki/Classes-Enum-reference)
+* [Registering & Adding Statuses](https://github.com/BenevolusGoat/status-effect-library/wiki/Registering-&-Adding-Status-Effects)
+* [Functions](https://github.com/BenevolusGoat/status-effect-library/wiki/Functions)
+* [Callbacks](https://github.com/BenevolusGoat/status-effect-library/wiki/Callbacks)
