@@ -1,0 +1,5 @@
+* ### [Home](https://github.com/BenevolusGoat/status-effect-library/wiki)
+* ### [Classes & Enums](https://github.com/BenevolusGoat/status-effect-library/wiki/Classes-Enum-reference)
+* ### [Registering & Adding Statuses](https://github.com/BenevolusGoat/status-effect-library/wiki/Registering-&-Adding-Status-Effects)
+* ### [Functions](https://github.com/BenevolusGoat/status-effect-library/wiki/Functions)
+* ### [Callbacks](https://github.com/BenevolusGoat/status-effect-library/wiki/Callbacks)
